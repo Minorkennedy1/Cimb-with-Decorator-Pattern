@@ -1,5 +1,4 @@
-<img width="997" height="717" alt="Image" src="[https://github.com/user-attachments/assets/04e07cd4-ca79-4a98-97d1-9ac7048fbf64](https://github.com/Minorkennedy1/Cimb-with-Decorator-Pattern/blob/70cdac9bc76440dbb60e2c946dc2c75d38427756/Cimb%20with%20Decorator%20Pattern.JPG)" />
-
+<img src="https://raw.githubusercontent.com/Minorkennedy1/Cimb-with-Decorator-Pattern/70cdac9bc76440dbb60e2c946dc2c75d38427756/Cimb%20with%20Decorator%20Pattern.JPG" width="700">
 
 CIMB is a digital bank that offers GSave and UpSave savings accounts.   As with a typical Savings Account, it contains accountNumber, accountName, and a balance for that account.
 
